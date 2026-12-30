@@ -1,5 +1,5 @@
 {
-  "name": "xsat10/libsignal",
+  "name": "@xsat10/libsignal",
   "version": "1.0.0",
   "description": "IBU LO",
   "main": "index.js",
